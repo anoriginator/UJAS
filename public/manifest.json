@@ -1,0 +1,47 @@
+{
+  "name": "Ujas — Develop Your Inner Dawn",
+  "short_name": "Ujas",
+  "description": "Your health signals, habits, and daily plan — one calm place. Track habits, earn XP, unlock badges, and develop your inner dawn.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0E1210",
+  "theme_color": "#5EC6A4",
+  "orientation": "portrait",
+  "scope": "/",
+  "lang": "en-CA",
+  "categories": ["health", "fitness", "lifestyle", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Check in",
+      "short_name": "Check in",
+      "url": "/?action=checkin",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "My habits",
+      "short_name": "Habits",
+      "url": "/?tab=habits",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
